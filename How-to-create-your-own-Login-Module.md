@@ -128,6 +128,8 @@ async doLogin(puppeteerPage, loginData) {
 
 see [Puppeteer](https://github.com/puppeteer/puppeteer) docs for more info.
 
+---
+
 #### Add your Login Module to Sharedown
 
 To use your module in **Sharedown**, you must add it to the list of its modules.
