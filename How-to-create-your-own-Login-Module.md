@@ -139,3 +139,5 @@ Open the **loginModule.js** file and add it to **#modules**
 ![](moduleslist.png)
 
 This is the string the user will see in **Sharedown** settings
+
+Then add it **setLoginModule()** function
