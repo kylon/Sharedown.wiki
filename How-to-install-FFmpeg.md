@@ -21,3 +21,17 @@ brew install ffmpeg
 Download FFmpeg release build from [here](https://www.gyan.dev/ffmpeg/builds/) (full or essentials)
 
 Unpack FFmpeg somewhere (for example: _C:\ffmpeg_)
+
+Go to **Settings -> System -> About**
+
+Open **Advanced System Settings**
+
+![](openEnvVars.jpg)
+
+Edit **Path** variable in **User variables**
+
+![](envvars.jpg)
+
+Add a new path and select the FFmpeg **bin** folder, for example
+
+![](ffmpegenv.jpg)
