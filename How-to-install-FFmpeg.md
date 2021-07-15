@@ -34,4 +34,4 @@ Edit **Path** variable in **User variables**
 
 Add a new path and select the FFmpeg **bin** folder, for example
 
-![](ffmpegenv.jpg)
+![](ffmpegenv.png)
