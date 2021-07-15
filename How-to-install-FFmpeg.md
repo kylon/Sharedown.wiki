@@ -18,4 +18,6 @@ brew install ffmpeg
 
 ### Windows
 
-See [YT-dlp tutorial for Windows](https://github.com/kylon/Sharedown/wiki/How-to-install-YTdlp) and replace YT-dlp with FFmpeg
+Download FFmpeg release build from [here](https://www.gyan.dev/ffmpeg/builds/) (full or essentials)
+
+Unpack FFmpeg somewhere (for example: _C:\ffmpeg_)
