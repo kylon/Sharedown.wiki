@@ -1,5 +1,7 @@
+Download latest YT-dlp from [here](https://github.com/yt-dlp/yt-dlp/releases)
+
 ### Linux / MacOS
-Follow YT-dlp README instructions
+Follow [YT-dlp README](https://github.com/yt-dlp/yt-dlp/blob/master/README.md) instructions
 
 ### Windows
 Go to **Settings** -> **System** -> **About**
