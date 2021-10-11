@@ -22,3 +22,6 @@ Edit **Path** variable in **User variables**
 Add a new path and select the folder where the **YT-dlp.exe** resides
 
 ![](editenvvars.jpg)
+
+
+Sign out from Windows and sign in again, or reboot your pc, to apply the changes
