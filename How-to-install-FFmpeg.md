@@ -35,3 +35,6 @@ Edit **Path** variable in **User variables**
 Add a new path and select the FFmpeg **bin** folder, for example
 
 ![](ffmpegenv.png)
+
+
+Sign out from Windows and sign in again, or reboot your pc, to apply the changes
