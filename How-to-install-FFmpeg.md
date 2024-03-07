@@ -18,6 +18,18 @@ brew install ffmpeg
 
 ### Windows
 
+two options available to install it:
+
+#### using winget
+
+run the following command in an elevated powershell terminal
+
+```winget install ffmpeg```
+
+_thanks to sabo-fx for the tip_
+
+#### from release package
+
 Download FFmpeg release build from [here](https://www.gyan.dev/ffmpeg/builds/) (full or essentials)
 
 Unpack FFmpeg somewhere (for example: _C:\ffmpeg_)
