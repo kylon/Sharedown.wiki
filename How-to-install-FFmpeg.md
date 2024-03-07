@@ -24,7 +24,9 @@ two options available to install it:
 
 run the following command in an elevated powershell terminal
 
-```winget install ffmpeg```
+```
+winget install ffmpeg
+```
 
 _thanks to sabo-fx for the tip_
 
