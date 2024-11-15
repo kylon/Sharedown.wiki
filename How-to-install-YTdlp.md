@@ -7,7 +7,7 @@ Follow [YT-dlp README](https://github.com/yt-dlp/yt-dlp/blob/master/README.md) i
 two options available to install it:
 
 #### using winget
-run the following commands in an elevated powershell terminal
+run the following commands in an elevated (admin) powershell terminal
 
 ```
 winget install YT-dlp
