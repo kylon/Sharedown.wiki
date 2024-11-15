@@ -10,8 +10,7 @@ two options available to install it:
 run the following commands in an elevated (admin) powershell terminal
 
 ```
-winget install YT-dlp
-winget install -e --id Python.Python.3.10 --scope machine
+winget install yt-dlp
 ```
 
 _thanks sabo-fx for the tip_
