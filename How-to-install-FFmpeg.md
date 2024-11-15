@@ -25,7 +25,7 @@ two options available to install it:
 run the following command in an elevated (admin) powershell terminal
 
 ```
-winget install ffmpeg
+winget install --id=Gyan.FFmpeg -e
 ```
 
 _thanks to sabo-fx for the tip_
