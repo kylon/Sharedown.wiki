@@ -22,7 +22,7 @@ two options available to install it:
 
 #### using winget
 
-run the following command in an elevated powershell terminal
+run the following command in an elevated (admin) powershell terminal
 
 ```
 winget install ffmpeg
